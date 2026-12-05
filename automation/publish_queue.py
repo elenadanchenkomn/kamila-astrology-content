@@ -301,6 +301,13 @@ def resolve_ids(acc: str = "main") -> tuple:
 
 
 def check():
+    try:
+        pages = api("GET", f"{G}/me/accounts", params={"fields": "id,name,instagram_business_account{id,username}",
+                                                       "limit": 50, "access_token": USER_TOKEN}).get("data", [])
+        for pg in pages:
+            print(f"📄 токен видит страницу: {pg.get('name')} ({pg.get('id')}), Instagram: {pg.get('instagram_business_account')}")
+    except MetaError as e:
+        print(f"⚠️ /me/accounts: {e}")
     accs = ["main", *(CFG.get("accounts") or {}).keys()]
     for acc in accs:
         try:
