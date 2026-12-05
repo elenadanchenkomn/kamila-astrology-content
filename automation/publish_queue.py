@@ -37,6 +37,7 @@ GV = CFG.get("graph_version", "v23.0")
 G = f"https://graph.facebook.com/{GV}"
 GV_VIDEO = f"https://graph-video.facebook.com/{GV}"
 TOKEN = os.environ.get("META_PAGE_TOKEN", "").strip()
+USER_TOKEN = TOKEN   # токен из секрета; TOKEN переключается на токен страницы нужного аккаунта
 REPO = os.environ.get("GITHUB_REPOSITORY", CFG.get("repo", "elenadanchenkomn/kamila-astrology-content"))
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 ONLY = os.environ.get("ONLY_KEY", "").strip()   # опубликовать одну задачу сейчас (для проверки)
@@ -127,6 +128,7 @@ def load_jobs() -> list:
             if not j.get("key") or not j.get("date"):
                 continue
             j = dict(j)
+            j.setdefault("account", data.get("account", "main"))   # main — русская Камила, en — английская
             j["id"] = f"{qf.parent.name}/{qf.stem}/{j['key']}" if "auto" in qf.parts else f"{qf.parent.name}/{j['key']}"
             j["when"] = datetime.fromisoformat(j["date"]).astimezone(TZ)
             j["files"] = [(ROOT / m) if "/" in m else (base / m) for m in j.get("media", [])]
@@ -266,29 +268,50 @@ def publish_facebook(j: dict, page: str) -> str:
 
 # ---------------- главное ----------------
 
-def resolve_ids() -> tuple:
-    """Страница и Instagram. В секрете может лежать токен страницы или бессрочный токен пользователя:
-    во втором случае берём из него токен страницы Камилы (FB_PAGE_ID / page_id в publisher.json)."""
+_ACCOUNTS: dict = {}
+
+
+def account_cfg(acc: str) -> dict:
+    if acc in ("", "main"):
+        return {"page_id": os.environ.get("FB_PAGE_ID", "").strip() or str(CFG.get("page_id", "")),
+                "ig_user_id": os.environ.get("IG_USER_ID", "").strip() or str(CFG.get("ig_user_id", ""))}
+    a = (CFG.get("accounts") or {}).get(acc)
+    if not a:
+        raise MetaError(f"аккаунт «{acc}» не описан в automation/publisher.json → accounts")
+    return {"page_id": str(a.get("page_id", "")), "ig_user_id": str(a.get("ig_user_id", ""))}
+
+
+def resolve_ids(acc: str = "main") -> tuple:
+    """Страница и Instagram аккаунта (main — русская Камила, en — английская). В секрете может лежать токен
+    страницы или бессрочный токен пользователя: во втором случае берём из него токен нужной страницы.
+    Глобальный TOKEN переключается на токен этой страницы."""
     global TOKEN
-    page = os.environ.get("FB_PAGE_ID", "").strip() or str(CFG.get("page_id", ""))
-    ig = os.environ.get("IG_USER_ID", "").strip() or str(CFG.get("ig_user_id", ""))
-    if not page:
-        page = api("GET", f"{G}/me", params={"fields": "id"})["id"]
-    info = api("GET", f"{G}/{page}", params={"fields": "access_token,instagram_business_account"})
-    if info.get("access_token"):
-        TOKEN = info["access_token"]
-    if not ig:
-        ig = (info.get("instagram_business_account") or {}).get("id", "")
+    if acc not in _ACCOUNTS:
+        c = account_cfg(acc)
+        page, ig = c["page_id"], c["ig_user_id"]
+        if not page:
+            page = api("GET", f"{G}/me", params={"fields": "id", "access_token": USER_TOKEN})["id"]
+        info = api("GET", f"{G}/{page}", params={"fields": "access_token,instagram_business_account",
+                                                 "access_token": USER_TOKEN})
+        if not ig:
+            ig = (info.get("instagram_business_account") or {}).get("id", "")
+        _ACCOUNTS[acc] = (page, ig, info.get("access_token") or USER_TOKEN)
+    page, ig, TOKEN = _ACCOUNTS[acc]
     return page, ig
 
 
 def check():
-    page, ig = resolve_ids()
-    p = api("GET", f"{G}/{page}", params={"fields": "name"})
-    i = api("GET", f"{G}/{ig}", params={"fields": "username,followers_count,media_count"}) if ig else {}
-    lim = api("GET", f"{G}/{ig}/content_publishing_limit", params={"fields": "quota_usage,config"}) if ig else {}
-    print(f"✅ Токен работает. Страница: {p.get('name')} ({page}); Instagram: @{i.get('username')} ({ig}), "
-          f"подписчиков {i.get('followers_count')}, публикаций {i.get('media_count')}; лимит: {lim.get('data')}")
+    accs = ["main", *(CFG.get("accounts") or {}).keys()]
+    for acc in accs:
+        try:
+            page, ig = resolve_ids(acc)
+            p = api("GET", f"{G}/{page}", params={"fields": "name"})
+            i = api("GET", f"{G}/{ig}", params={"fields": "username,followers_count,media_count"}) if ig else {}
+            lim = api("GET", f"{G}/{ig}/content_publishing_limit", params={"fields": "quota_usage,config"}) if ig else {}
+            print(f"✅ [{acc}] Страница: {p.get('name')} ({page}); Instagram: @{i.get('username')} ({ig or 'не привязан'}), "
+                  f"подписчиков {i.get('followers_count')}, публикаций {i.get('media_count')}; лимит: {lim.get('data')}")
+        except MetaError as e:
+            print(f"❌ [{acc}] нет доступа: {e}")
 
 
 def main():
@@ -326,16 +349,15 @@ def main():
 
     if DRY_RUN:
         for j in due:
-            print(f"🧪 {j['id']}: {j['network']} {j['type']} {j['when']:%d.%m %H:%M}, файлов {len(j['files'])}")
+            print(f"🧪 {j['id']} [{j['account']}]: {j['network']} {j['type']} {j['when']:%d.%m %H:%M}, файлов {len(j['files'])}")
         if missing:
             print("⚠️ Нет файлов: " + ", ".join(missing))
         return
 
-    page, ig = resolve_ids()
-    print(f"📘 Страница {page}, 📸 Instagram {ig or 'не привязан'}")
     errors = []
     for j in due:
         try:
+            page, ig = resolve_ids(j["account"])
             absent = [f.name for f in j["files"] if not f.exists()]
             if absent:
                 raise MetaError("нет файлов: " + ", ".join(absent))
