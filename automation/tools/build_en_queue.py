@@ -39,10 +39,10 @@ for i, p in enumerate(order):
     when = datetime(d.year, d.month, d.day, 9, 30, tzinfo=NY).isoformat(timespec="minutes")
     story_when = datetime(d.year, d.month, d.day, 12, 30, tzinfo=NY).isoformat(timespec="minutes")
     jobs += [
-      {"key": f"{d}-{slug}-ig", "network": "instagram", "type": "POST", "date": when, "media": [f"{slug}/feed.jpg"],
+      {"key": f"{d}-{slug}-ig", "network": "instagram", "type": "POST", "date": when, "media": [f"images/en/{slug}/feed.jpg"],
        "text": f"{p['pin_title']} ✨\n\n{body}\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\n{disc}\n\n{hashtags}"},
-      {"key": f"{d}-{slug}-ig-story", "network": "instagram", "type": "STORY", "date": story_when, "media": [f"{slug}/story.jpg"], "text": ""},
-      {"key": f"{d}-{slug}-fb", "network": "facebook", "type": "POST", "date": when, "media": [f"{slug}/feed.jpg"],
+      {"key": f"{d}-{slug}-ig-story", "network": "instagram", "type": "STORY", "date": story_when, "media": [f"images/en/{slug}/story.jpg"], "text": ""},
+      {"key": f"{d}-{slug}-fb", "network": "facebook", "type": "POST", "date": when, "media": [f"images/en/{slug}/feed.jpg"],
        "text": f"{p['pin_title']} ✨\n\n{body}\n\n👉 {url.format(src='facebook')}\n\n{disc}"},
     ]
 q = {"publisher": "github", "account": "en", "media_dir": "images/en",
