@@ -1,0 +1,70 @@
+{
+  "week": "2026-12-07",
+  "publisher": "metricool",
+  "timeZone": "Europe/Moscow",
+  "moonCalculation": {
+    "engine": "Swiss Ephemeris 2.10.3.2 Moshier",
+    "referenceTime": "06:00 UTC = 09:00 Moscow",
+    "geocentric": true,
+    "tropical": true,
+    "values": [
+      {
+        "day": 7,
+        "sign": 7,
+        "phase": 340.25
+      },
+      {
+        "day": 8,
+        "sign": 8,
+        "phase": 351.36
+      },
+      {
+        "day": 9,
+        "sign": 8,
+        "phase": 2.34
+      },
+      {
+        "day": 10,
+        "sign": 9,
+        "phase": 13.23
+      },
+      {
+        "day": 11,
+        "sign": 9,
+        "phase": 24.05
+      },
+      {
+        "day": 12,
+        "sign": 9,
+        "phase": 34.83
+      },
+      {
+        "day": 13,
+        "sign": 10,
+        "phase": 45.61
+      }
+    ]
+  },
+  "sources": [
+    "https://www.astro.com/swisseph/ae/2000/ae_2026.pdf",
+    "https://www.lunarcalendar.eu/new-moon/december-2026/"
+  ],
+  "design": {
+    "background": "#f7f2e9",
+    "ink": "#171717",
+    "gold": "#b79a59",
+    "coverTool": "built-in ImageGen",
+    "coverReference": "User-provided illustrated Kamila portrait",
+    "coverPrompt": "One vertical 9:16 cover; preserve long black hair, closed eyes, crescent earring and gold star necklace. Ivory, black, muted gold, portrait below legible Russian title. Titles: «Неделя с новым намерением» / «7–13 декабря» and «Новолуние: Луна исчезла?» / «Камила отвечает». Brand «КАМИЛА». No mockup or extra words."
+  },
+  "content": {
+    "reelsSeconds": 27,
+    "voice": "none; readable titles",
+    "thirdPartyMusic": false,
+    "feeds": {
+      "instagram": 5,
+      "facebook": 4
+    },
+    "dailyStoriesPerNetwork": 7
+  }
+}
