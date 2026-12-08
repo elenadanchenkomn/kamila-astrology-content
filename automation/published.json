@@ -100,6 +100,16 @@
    "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
+  "2026-12/2026-12-08/2026-12-08-moon-fb": {
+   "at": "2026-12-08T10:02+03:00",
+   "attempts": 1,
+   "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
+  },
+  "2026-12/2026-12-08/2026-12-08-moon-ig-story": {
+   "at": "2026-12-08T10:02+03:00",
+   "attempts": 1,
+   "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
+  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
