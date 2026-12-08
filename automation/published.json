@@ -171,13 +171,13 @@
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
   "en-2026-12-plan/2026-12-08-2027-taurus-fb": {
-   "at": "2026-12-08T17:46+03:00",
-   "attempts": 2,
+   "at": "2026-12-08T18:01+03:00",
+   "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
   "en-2026-12-plan/2026-12-08-2027-taurus-ig": {
-   "at": "2026-12-08T17:46+03:00",
-   "attempts": 2,
+   "at": "2026-12-08T18:01+03:00",
+   "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   }
  },
