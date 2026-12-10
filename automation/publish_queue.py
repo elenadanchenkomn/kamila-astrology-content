@@ -302,6 +302,14 @@ def resolve_ids(acc: str = "main") -> tuple:
 
 def check():
     try:
+        dbg = api("GET", f"{G}/debug_token", params={"input_token": USER_TOKEN, "access_token": USER_TOKEN}).get("data", {})
+        import datetime as _dt
+        exp = dbg.get("expires_at") or 0
+        print(f"🔑 Токен: тип {dbg.get('type')}, действителен: {dbg.get('is_valid')}, истекает: "
+              + ("никогда" if not exp else _dt.datetime.utcfromtimestamp(exp).strftime('%Y-%m-%d %H:%M UTC')))
+    except MetaError as e:
+        print(f"⚠️ debug_token: {e}")
+    try:
         pages = api("GET", f"{G}/me/accounts", params={"fields": "id,name,instagram_business_account{id,username}",
                                                        "limit": 50, "access_token": USER_TOKEN}).get("data", [])
         for pg in pages:
