@@ -2,7 +2,7 @@
  "publisher": "github",
  "account": "en",
  "media_dir": "images/en",
- "note": "Английская Камила: 1 пост в день в IG+FB в 9:30 по Нью-Йорку и сторис в 12:30. Картинки — пины с сайта, переложенные в 4:5 и 9:16. 05.12: первые 3 поста опубликованы сразу (launch-*), остальной план сдвинут на 3 дня раньше — до 30.01.2027.",
+ "note": "Английская Камила: 1 пост в день в IG+FB в 9:30 по Нью-Йорку и сторис в 12:30. Картинки — пины с сайта, переложенные в 4:5 и 9:16. 05.12: первые 3 поста опубликованы сразу (launch-*), остальной план сдвинут на 3 дня раньше — до 30.01.2027. 10.12: 5 постов, не вышедших 06–10.12 из-за токена, перенесены в конец плана.",
  "jobs": [
   {
    "key": "launch-life-path-1-ig",
@@ -73,146 +73,6 @@
     "images/en/2027-aries/story.jpg"
    ],
    "text": ""
-  },
-  {
-   "key": "2026-12-06-natal-reading-ig",
-   "network": "instagram",
-   "type": "POST",
-   "date": "2026-12-06T09:30-05:00",
-   "media": [
-    "images/en/natal-reading/feed.jpg"
-   ],
-   "text": "Birth Chart Reading: What Your Natal Chart Says About You ✨\n\nA personal reading of your birth chart: character, strengths, love, money and calling — calculated from your exact birth time.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#birthchart #natalchart #astrology #kamilaastrologer"
-  },
-  {
-   "key": "2026-12-06-natal-reading-fb",
-   "network": "facebook",
-   "type": "POST",
-   "date": "2026-12-06T09:30-05:00",
-   "media": [
-    "images/en/natal-reading/feed.jpg"
-   ],
-   "text": "Birth Chart Reading: What Your Natal Chart Says About You ✨\n\nA personal reading of your birth chart: character, strengths, love, money and calling — calculated from your exact birth time.\n\n👉 https://astrologkamila.com/en/services/natal/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=natal-reading\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
-  },
-  {
-   "key": "2026-12-06-natal-reading-ig-story",
-   "network": "instagram",
-   "type": "STORY",
-   "date": "2026-12-06T12:30-05:00",
-   "media": [
-    "images/en/natal-reading/story.jpg"
-   ],
-   "text": ""
-  },
-  {
-   "key": "2026-12-07-moon-love-ig",
-   "network": "instagram",
-   "type": "POST",
-   "date": "2026-12-07T09:30-05:00",
-   "media": [
-    "images/en/moon-love/feed.jpg"
-   ],
-   "text": "The Moon in Relationships: Emotional Compatibility in Astrology ✨\n\nWhy your Moon signs matter more than Sun signs for feeling at home with someone.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#moonsign #compatibility #loveastrology #zodiacsigns #kamilaastrologer"
-  },
-  {
-   "key": "2026-12-07-moon-love-fb",
-   "network": "facebook",
-   "type": "POST",
-   "date": "2026-12-07T09:30-05:00",
-   "media": [
-    "images/en/moon-love/feed.jpg"
-   ],
-   "text": "The Moon in Relationships: Emotional Compatibility in Astrology ✨\n\nWhy your Moon signs matter more than Sun signs for feeling at home with someone.\n\n👉 https://astrologkamila.com/en/blog/moon-in-relationships/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=moon-love\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
-  },
-  {
-   "key": "2026-12-07-moon-love-ig-story",
-   "network": "instagram",
-   "type": "STORY",
-   "date": "2026-12-07T12:30-05:00",
-   "media": [
-    "images/en/moon-love/story.jpg"
-   ],
-   "text": ""
-  },
-  {
-   "key": "2026-12-08-2027-taurus-ig",
-   "network": "instagram",
-   "type": "POST",
-   "date": "2026-12-08T09:30-05:00",
-   "media": [
-    "images/en/2027-taurus/feed.jpg"
-   ],
-   "text": "Taurus Horoscope 2027: Love, Money & Career Month by Month ✨\n\nTaurus 2027: Saturn and Neptune spend the whole year in your solar 12th house (rest, healing and the inner world). Jupiter moves through your 4th house (home and family) and on July 26 enters your 5th (love, joy and creativity). Get a personal 2027 forecast from your full birth chart — month by month.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#taurus2027 #horoscope2027 #astrology #horoscope #zodiac #astrology2027 #kamilaastrologer"
-  },
-  {
-   "key": "2026-12-08-2027-taurus-fb",
-   "network": "facebook",
-   "type": "POST",
-   "date": "2026-12-08T09:30-05:00",
-   "media": [
-    "images/en/2027-taurus/feed.jpg"
-   ],
-   "text": "Taurus Horoscope 2027: Love, Money & Career Month by Month ✨\n\nTaurus 2027: Saturn and Neptune spend the whole year in your solar 12th house (rest, healing and the inner world). Jupiter moves through your 4th house (home and family) and on July 26 enters your 5th (love, joy and creativity). Get a personal 2027 forecast from your full birth chart — month by month.\n\n👉 https://astrologkamila.com/en/services/year2027/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=2027-taurus\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
-  },
-  {
-   "key": "2026-12-08-2027-taurus-ig-story",
-   "network": "instagram",
-   "type": "STORY",
-   "date": "2026-12-08T12:30-05:00",
-   "media": [
-    "images/en/2027-taurus/story.jpg"
-   ],
-   "text": ""
-  },
-  {
-   "key": "2026-12-09-tarot-magician-ig",
-   "network": "instagram",
-   "type": "POST",
-   "date": "2026-12-09T09:30-05:00",
-   "media": [
-    "images/en/tarot-magician/feed.jpg"
-   ],
-   "text": "The Magician Tarot Card Meaning: Love, Career and Advice ✨\n\nThe Magician — will, skill, every tool at hand. You already have what you need — knowledge, connections, resources. The Magician reminds you not to wait for the perfect moment but to combine what you have and act. Love, work and advice, plus a free card of the day.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#tarot #tarotmeaning #themagician #tarotreading #tarotcards #kamilaastrologer"
-  },
-  {
-   "key": "2026-12-09-tarot-magician-fb",
-   "network": "facebook",
-   "type": "POST",
-   "date": "2026-12-09T09:30-05:00",
-   "media": [
-    "images/en/tarot-magician/feed.jpg"
-   ],
-   "text": "The Magician Tarot Card Meaning: Love, Career and Advice ✨\n\nThe Magician — will, skill, every tool at hand. You already have what you need — knowledge, connections, resources. The Magician reminds you not to wait for the perfect moment but to combine what you have and act. Love, work and advice, plus a free card of the day.\n\n👉 https://astrologkamila.com/en/tarot/magician/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=tarot-magician\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
-  },
-  {
-   "key": "2026-12-09-tarot-magician-ig-story",
-   "network": "instagram",
-   "type": "STORY",
-   "date": "2026-12-09T12:30-05:00",
-   "media": [
-    "images/en/tarot-magician/story.jpg"
-   ],
-   "text": ""
-  },
-  {
-   "key": "2026-12-10-life-path-2-ig",
-   "network": "instagram",
-   "type": "POST",
-   "date": "2026-12-10T09:30-05:00",
-   "media": [
-    "images/en/life-path-2/feed.jpg"
-   ],
-   "text": "Life Path Number 2 Meaning: The Diplomat in Numerology ✨\n\nLife Path 2 — the diplomat. Sensitive, cooperative, a natural peacemaker. Calculate your Life Path number free by date of birth and read what it says about you.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#lifepathnumber #numerology #lifepath2 #spirituality #kamilaastrologer"
-  },
-  {
-   "key": "2026-12-10-life-path-2-fb",
-   "network": "facebook",
-   "type": "POST",
-   "date": "2026-12-10T09:30-05:00",
-   "media": [
-    "images/en/life-path-2/feed.jpg"
-   ],
-   "text": "Life Path Number 2 Meaning: The Diplomat in Numerology ✨\n\nLife Path 2 — the diplomat. Sensitive, cooperative, a natural peacemaker. Calculate your Life Path number free by date of birth and read what it says about you.\n\n👉 https://astrologkamila.com/en/numerology/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=life-path-2\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
   },
   {
    "key": "2026-12-10-life-path-2-ig-story",
@@ -1753,6 +1613,146 @@
     "images/en/tarot-world/story.jpg"
    ],
    "text": ""
+  },
+  {
+   "key": "2027-01-31-natal-reading-ig",
+   "network": "instagram",
+   "type": "POST",
+   "date": "2027-01-31T09:30-05:00",
+   "media": [
+    "images/en/natal-reading/feed.jpg"
+   ],
+   "text": "Birth Chart Reading: What Your Natal Chart Says About You ✨\n\nA personal reading of your birth chart: character, strengths, love, money and calling — calculated from your exact birth time.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#birthchart #natalchart #astrology #kamilaastrologer"
+  },
+  {
+   "key": "2027-01-31-natal-reading-fb",
+   "network": "facebook",
+   "type": "POST",
+   "date": "2027-01-31T09:30-05:00",
+   "media": [
+    "images/en/natal-reading/feed.jpg"
+   ],
+   "text": "Birth Chart Reading: What Your Natal Chart Says About You ✨\n\nA personal reading of your birth chart: character, strengths, love, money and calling — calculated from your exact birth time.\n\n👉 https://astrologkamila.com/en/services/natal/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=natal-reading\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
+  },
+  {
+   "key": "2027-01-31-natal-reading-ig-story",
+   "network": "instagram",
+   "type": "STORY",
+   "date": "2027-01-31T12:30-05:00",
+   "media": [
+    "images/en/natal-reading/story.jpg"
+   ],
+   "text": ""
+  },
+  {
+   "key": "2027-02-01-moon-love-ig",
+   "network": "instagram",
+   "type": "POST",
+   "date": "2027-02-01T09:30-05:00",
+   "media": [
+    "images/en/moon-love/feed.jpg"
+   ],
+   "text": "The Moon in Relationships: Emotional Compatibility in Astrology ✨\n\nWhy your Moon signs matter more than Sun signs for feeling at home with someone.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#moonsign #compatibility #loveastrology #zodiacsigns #kamilaastrologer"
+  },
+  {
+   "key": "2027-02-01-moon-love-fb",
+   "network": "facebook",
+   "type": "POST",
+   "date": "2027-02-01T09:30-05:00",
+   "media": [
+    "images/en/moon-love/feed.jpg"
+   ],
+   "text": "The Moon in Relationships: Emotional Compatibility in Astrology ✨\n\nWhy your Moon signs matter more than Sun signs for feeling at home with someone.\n\n👉 https://astrologkamila.com/en/blog/moon-in-relationships/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=moon-love\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
+  },
+  {
+   "key": "2027-02-01-moon-love-ig-story",
+   "network": "instagram",
+   "type": "STORY",
+   "date": "2027-02-01T12:30-05:00",
+   "media": [
+    "images/en/moon-love/story.jpg"
+   ],
+   "text": ""
+  },
+  {
+   "key": "2027-02-02-2027-taurus-ig",
+   "network": "instagram",
+   "type": "POST",
+   "date": "2027-02-02T09:30-05:00",
+   "media": [
+    "images/en/2027-taurus/feed.jpg"
+   ],
+   "text": "Taurus Horoscope 2027: Love, Money & Career Month by Month ✨\n\nTaurus 2027: Saturn and Neptune spend the whole year in your solar 12th house (rest, healing and the inner world). Jupiter moves through your 4th house (home and family) and on July 26 enters your 5th (love, joy and creativity). Get a personal 2027 forecast from your full birth chart — month by month.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#taurus2027 #horoscope2027 #astrology #horoscope #zodiac #astrology2027 #kamilaastrologer"
+  },
+  {
+   "key": "2027-02-02-2027-taurus-fb",
+   "network": "facebook",
+   "type": "POST",
+   "date": "2027-02-02T09:30-05:00",
+   "media": [
+    "images/en/2027-taurus/feed.jpg"
+   ],
+   "text": "Taurus Horoscope 2027: Love, Money & Career Month by Month ✨\n\nTaurus 2027: Saturn and Neptune spend the whole year in your solar 12th house (rest, healing and the inner world). Jupiter moves through your 4th house (home and family) and on July 26 enters your 5th (love, joy and creativity). Get a personal 2027 forecast from your full birth chart — month by month.\n\n👉 https://astrologkamila.com/en/services/year2027/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=2027-taurus\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
+  },
+  {
+   "key": "2027-02-02-2027-taurus-ig-story",
+   "network": "instagram",
+   "type": "STORY",
+   "date": "2027-02-02T12:30-05:00",
+   "media": [
+    "images/en/2027-taurus/story.jpg"
+   ],
+   "text": ""
+  },
+  {
+   "key": "2027-02-03-tarot-magician-ig",
+   "network": "instagram",
+   "type": "POST",
+   "date": "2027-02-03T09:30-05:00",
+   "media": [
+    "images/en/tarot-magician/feed.jpg"
+   ],
+   "text": "The Magician Tarot Card Meaning: Love, Career and Advice ✨\n\nThe Magician — will, skill, every tool at hand. You already have what you need — knowledge, connections, resources. The Magician reminds you not to wait for the perfect moment but to combine what you have and act. Love, work and advice, plus a free card of the day.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#tarot #tarotmeaning #themagician #tarotreading #tarotcards #kamilaastrologer"
+  },
+  {
+   "key": "2027-02-03-tarot-magician-fb",
+   "network": "facebook",
+   "type": "POST",
+   "date": "2027-02-03T09:30-05:00",
+   "media": [
+    "images/en/tarot-magician/feed.jpg"
+   ],
+   "text": "The Magician Tarot Card Meaning: Love, Career and Advice ✨\n\nThe Magician — will, skill, every tool at hand. You already have what you need — knowledge, connections, resources. The Magician reminds you not to wait for the perfect moment but to combine what you have and act. Love, work and advice, plus a free card of the day.\n\n👉 https://astrologkamila.com/en/tarot/magician/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=tarot-magician\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
+  },
+  {
+   "key": "2027-02-03-tarot-magician-ig-story",
+   "network": "instagram",
+   "type": "STORY",
+   "date": "2027-02-03T12:30-05:00",
+   "media": [
+    "images/en/tarot-magician/story.jpg"
+   ],
+   "text": ""
+  },
+  {
+   "key": "2027-02-04-life-path-2-ig",
+   "network": "instagram",
+   "type": "POST",
+   "date": "2027-02-04T09:30-05:00",
+   "media": [
+    "images/en/life-path-2/feed.jpg"
+   ],
+   "text": "Life Path Number 2 Meaning: The Diplomat in Numerology ✨\n\nLife Path 2 — the diplomat. Sensitive, cooperative, a natural peacemaker. Calculate your Life Path number free by date of birth and read what it says about you.\n\n🔮 Free Tarot card of the day & personal readings — link in bio.\n\nFor entertainment and self-reflection · Kamila is an AI astrologer.\n\n#lifepathnumber #numerology #lifepath2 #spirituality #kamilaastrologer"
+  },
+  {
+   "key": "2027-02-04-life-path-2-fb",
+   "network": "facebook",
+   "type": "POST",
+   "date": "2027-02-04T09:30-05:00",
+   "media": [
+    "images/en/life-path-2/feed.jpg"
+   ],
+   "text": "Life Path Number 2 Meaning: The Diplomat in Numerology ✨\n\nLife Path 2 — the diplomat. Sensitive, cooperative, a natural peacemaker. Calculate your Life Path number free by date of birth and read what it says about you.\n\n👉 https://astrologkamila.com/en/numerology/?utm_source=facebook&utm_medium=social&utm_campaign=en_organic&utm_content=life-path-2\n\nFor entertainment and self-reflection · Kamila is an AI astrologer."
   }
  ]
 }
