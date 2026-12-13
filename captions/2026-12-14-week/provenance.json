@@ -1,0 +1,70 @@
+{
+  "week": "2026-12-14",
+  "publisher": "metricool",
+  "moon": {
+    "engine": "Swiss Ephemeris 2.10.3.2, Moshier",
+    "time": "06:00 UTC / 09:00 Moscow",
+    "tropical": true,
+    "days": [
+      {
+        "day": 14,
+        "sign": 10,
+        "angle": 56.46
+      },
+      {
+        "day": 15,
+        "sign": 11,
+        "angle": 67.44
+      },
+      {
+        "day": 16,
+        "sign": 11,
+        "angle": 78.64
+      },
+      {
+        "day": 17,
+        "sign": 11,
+        "angle": 90.14
+      },
+      {
+        "day": 18,
+        "sign": 0,
+        "angle": 102.02
+      },
+      {
+        "day": 19,
+        "sign": 0,
+        "angle": 114.36
+      },
+      {
+        "day": 20,
+        "sign": 1,
+        "angle": 127.19
+      }
+    ]
+  },
+  "sources": [
+    "https://www.timeanddate.com/moon/phases/timezone/utc",
+    "https://science.nasa.gov/eclipses/geometry/"
+  ],
+  "design": {
+    "colors": [
+      "#f7f2e9",
+      "#171717",
+      "#b79a59"
+    ],
+    "covers": "built-in ImageGen, illustrated Kamila reference provided by user",
+    "coverPrompts": [
+      "One vertical 9:16 cover. Match reference woman: black hair, closed eyes, crescent earring, star necklace. Ivory, black, gold, minimal orbit. Exact text: Неделя маленьких шагов; 14–20 декабря; КАМИЛА.",
+      "Same reference style and layout. Exact text: Почему затмения не каждый месяц?; Камила отвечает; КАМИЛА."
+    ],
+    "reels": "27 seconds, readable titles; no voice or third-party music",
+    "carousel": "1080x1350",
+    "stories": "1080x1920"
+  },
+  "checks": {
+    "visualReview": "All cards and covers inspected; no overflow",
+    "schedule": "Europe/Moscow, explicit +03:00",
+    "duplicateProtection": "Metricool queue checked; publisher=metricool prevents direct GitHub publisher processing"
+  }
+}
