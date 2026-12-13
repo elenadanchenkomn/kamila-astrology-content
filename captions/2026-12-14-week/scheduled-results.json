@@ -1,0 +1,727 @@
+{
+  "week": "2026-12-14",
+  "publisher": "metricool",
+  "status": "scheduled_and_verified",
+  "mediaCommit": "313c6bb2f08c3a864a394a78b5b7d719b53d49ed",
+  "entries": [
+    {
+      "key": "weekly-fb",
+      "id": 466164408,
+      "uuid": "4611974830469697051",
+      "publicationDate": {
+        "dateTime": "2026-12-14T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-6790316146291931460.mp4"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=4611974830469697051"
+    },
+    {
+      "key": "money-fb",
+      "id": 466164013,
+      "uuid": "9217520827758627438",
+      "publicationDate": {
+        "dateTime": "2026-12-15T11:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-1081794522118315710.png",
+        "https://static.metricool.com/planner/202612/7469431-file-5238912298867329639.png",
+        "https://static.metricool.com/planner/202612/7469431-file-281072606695177533.png",
+        "https://static.metricool.com/planner/202612/7469431-file-13526057167924215557.png",
+        "https://static.metricool.com/planner/202612/7469431-file-9173588590141030911.png",
+        "https://static.metricool.com/planner/202612/7469431-file-1918124537434653352.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=9217520827758627438"
+    },
+    {
+      "key": "weekly-ig",
+      "id": 466164539,
+      "uuid": "-8170118901283075245",
+      "publicationDate": {
+        "dateTime": "2026-12-14T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-5109472364991031907.mp4"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-8170118901283075245"
+    },
+    {
+      "key": "answer-ig",
+      "id": 466164478,
+      "uuid": "-4238544046015688760",
+      "publicationDate": {
+        "dateTime": "2026-12-16T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-4643671147409251919.mp4"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-4238544046015688760"
+    },
+    {
+      "key": "love-fb",
+      "id": 466164624,
+      "uuid": "7410384122761465750",
+      "publicationDate": {
+        "dateTime": "2026-12-17T12:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-626969590909430768.png",
+        "https://static.metricool.com/planner/202612/7469431-file-8843556161765833075.png",
+        "https://static.metricool.com/planner/202612/7469431-file-13763365777938828420.png",
+        "https://static.metricool.com/planner/202612/7469431-file-13705484328713027886.png",
+        "https://static.metricool.com/planner/202612/7469431-file-1913453280016773313.png",
+        "https://static.metricool.com/planner/202612/7469431-file-17780522739949294396.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=7410384122761465750"
+    },
+    {
+      "key": "love-ig",
+      "id": 466164691,
+      "uuid": "-3696810371988175141",
+      "publicationDate": {
+        "dateTime": "2026-12-17T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-14900129656711784359.png",
+        "https://static.metricool.com/planner/202612/7469431-file-11308549686655015462.png",
+        "https://static.metricool.com/planner/202612/7469431-file-12152737088023154833.png",
+        "https://static.metricool.com/planner/202612/7469431-file-4541302289822551772.png",
+        "https://static.metricool.com/planner/202612/7469431-file-5204744639847935012.png",
+        "https://static.metricool.com/planner/202612/7469431-file-4794517285236993994.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-3696810371988175141"
+    },
+    {
+      "key": "compatibility-fb",
+      "id": 466164768,
+      "uuid": "4124364642174059275",
+      "publicationDate": {
+        "dateTime": "2026-12-18T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-2685866808486904801.png",
+        "https://static.metricool.com/planner/202612/7469431-file-3783454196584387970.png",
+        "https://static.metricool.com/planner/202612/7469431-file-13446575842328657722.png",
+        "https://static.metricool.com/planner/202612/7469431-file-11697285582950198151.png",
+        "https://static.metricool.com/planner/202612/7469431-file-2355234375003283520.png",
+        "https://static.metricool.com/planner/202612/7469431-file-9690994516662217571.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=4124364642174059275"
+    },
+    {
+      "key": "compatibility-ig",
+      "id": 466164868,
+      "uuid": "-7590335973651626447",
+      "publicationDate": {
+        "dateTime": "2026-12-18T19:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-12095361570736491753.png",
+        "https://static.metricool.com/planner/202612/7469431-file-16316798618952786216.png",
+        "https://static.metricool.com/planner/202612/7469431-file-13962919804759937746.png",
+        "https://static.metricool.com/planner/202612/7469431-file-819458216697015129.png",
+        "https://static.metricool.com/planner/202612/7469431-file-5227624478279480657.png",
+        "https://static.metricool.com/planner/202612/7469431-file-15822058890208022164.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-7590335973651626447"
+    },
+    {
+      "key": "story-14-instagram",
+      "id": 466165160,
+      "uuid": "-5245661531429911532",
+      "publicationDate": {
+        "dateTime": "2026-12-14T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-5986285593746167618.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-5245661531429911532"
+    },
+    {
+      "key": "story-15-instagram",
+      "id": 466165012,
+      "uuid": "-2912247080576007873",
+      "publicationDate": {
+        "dateTime": "2026-12-15T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-408087661389441429.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-2912247080576007873"
+    },
+    {
+      "key": "story-16-instagram",
+      "id": 466165090,
+      "uuid": "-5893556676422254302",
+      "publicationDate": {
+        "dateTime": "2026-12-16T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-14447393805145525059.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-5893556676422254302"
+    },
+    {
+      "key": "story-17-instagram",
+      "id": 466164961,
+      "uuid": "-8390854097460966624",
+      "publicationDate": {
+        "dateTime": "2026-12-17T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-8754010378005296638.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-8390854097460966624"
+    },
+    {
+      "key": "story-18-instagram",
+      "id": 466165374,
+      "uuid": "4394419032592764729",
+      "publicationDate": {
+        "dateTime": "2026-12-18T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-16876464145772933785.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=4394419032592764729"
+    },
+    {
+      "key": "story-19-instagram",
+      "id": 466165465,
+      "uuid": "-7504084372777972540",
+      "publicationDate": {
+        "dateTime": "2026-12-19T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-3991419148365508802.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-7504084372777972540"
+    },
+    {
+      "key": "story-20-instagram",
+      "id": 466165262,
+      "uuid": "-5935218951591015487",
+      "publicationDate": {
+        "dateTime": "2026-12-20T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "facebook",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        },
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-9409949494740730399.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=-5935218951591015487"
+    },
+    {
+      "key": "money-ig",
+      "id": 466165325,
+      "uuid": "5724163712108283282",
+      "publicationDate": {
+        "dateTime": "2026-12-15T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202612/7469431-file-6182044935414794942.png",
+        "https://static.metricool.com/planner/202612/7469431-file-14181784988939116142.png",
+        "https://static.metricool.com/planner/202612/7469431-file-15717585216048989047.png",
+        "https://static.metricool.com/planner/202612/7469431-file-12236929641244629336.png",
+        "https://static.metricool.com/planner/202612/7469431-file-9838782176129745921.png",
+        "https://static.metricool.com/planner/202612/7469431-file-14774073382666892961.png"
+      ],
+      "autoPublish": true,
+      "draft": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7469431&openWithPostUuid=5724163712108283282"
+    }
+  ],
+  "verification": [
+    {
+      "key": "weekly-fb",
+      "id": 466164408,
+      "uuid": "4611974830469697051",
+      "network": "facebook",
+      "type": "REEL",
+      "expected": "2026-12-14T12:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-14T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "money-fb",
+      "id": 466164013,
+      "uuid": "9217520827758627438",
+      "network": "facebook",
+      "type": "POST",
+      "expected": "2026-12-15T10:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-15T11:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "weekly-ig",
+      "id": 466164539,
+      "uuid": "-8170118901283075245",
+      "network": "instagram",
+      "type": "REEL",
+      "expected": "2026-12-14T12:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-14T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "answer-ig",
+      "id": 466164478,
+      "uuid": "-4238544046015688760",
+      "network": "instagram",
+      "type": "REEL",
+      "expected": "2026-12-16T19:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-16T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "love-fb",
+      "id": 466164624,
+      "uuid": "7410384122761465750",
+      "network": "facebook",
+      "type": "POST",
+      "expected": "2026-12-17T11:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-17T12:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "love-ig",
+      "id": 466164691,
+      "uuid": "-3696810371988175141",
+      "network": "instagram",
+      "type": "POST",
+      "expected": "2026-12-17T19:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-17T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "compatibility-fb",
+      "id": 466164768,
+      "uuid": "4124364642174059275",
+      "network": "facebook",
+      "type": "POST",
+      "expected": "2026-12-18T12:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-18T13:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "compatibility-ig",
+      "id": 466164868,
+      "uuid": "-7590335973651626447",
+      "network": "instagram",
+      "type": "POST",
+      "expected": "2026-12-18T18:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-18T19:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-14-instagram",
+      "id": 466165160,
+      "uuid": "-5245661531429911532",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-14T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-14T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-14-facebook",
+      "id": 466165160,
+      "uuid": "-5245661531429911532",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-14T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-14T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-15-instagram",
+      "id": 466165012,
+      "uuid": "-2912247080576007873",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-15T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-15T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-15-facebook",
+      "id": 466165012,
+      "uuid": "-2912247080576007873",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-15T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-15T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-16-instagram",
+      "id": 466165090,
+      "uuid": "-5893556676422254302",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-16T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-16T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-16-facebook",
+      "id": 466165090,
+      "uuid": "-5893556676422254302",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-16T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-16T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-17-instagram",
+      "id": 466164961,
+      "uuid": "-8390854097460966624",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-17T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-17T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-17-facebook",
+      "id": 466164961,
+      "uuid": "-8390854097460966624",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-17T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-17T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-18-instagram",
+      "id": 466165374,
+      "uuid": "4394419032592764729",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-18T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-18T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-18-facebook",
+      "id": 466165374,
+      "uuid": "4394419032592764729",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-18T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-18T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-19-instagram",
+      "id": 466165465,
+      "uuid": "-7504084372777972540",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-19T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-19T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-19-facebook",
+      "id": 466165465,
+      "uuid": "-7504084372777972540",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-19T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-19T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-20-instagram",
+      "id": 466165262,
+      "uuid": "-5935218951591015487",
+      "network": "instagram",
+      "type": "STORY",
+      "expected": "2026-12-20T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-20T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "story-20-facebook",
+      "id": 466165262,
+      "uuid": "-5935218951591015487",
+      "network": "facebook",
+      "type": "STORY",
+      "expected": "2026-12-20T09:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-20T10:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    },
+    {
+      "key": "money-ig",
+      "id": 466165325,
+      "uuid": "5724163712108283282",
+      "network": "instagram",
+      "type": "POST",
+      "expected": "2026-12-15T19:00:00+03:00",
+      "actual": {
+        "dateTime": "2026-12-15T20:00:00",
+        "timezone": "Asia/Tbilisi"
+      },
+      "ok": true
+    }
+  ],
+  "errors": []
+}
