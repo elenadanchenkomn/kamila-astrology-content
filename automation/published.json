@@ -220,6 +220,21 @@
    "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
+  "2026-12/2026-12-14/2026-12-14-daily-chakra-muladhara-fb": {
+   "at": "2026-12-14T09:02+03:00",
+   "attempts": 1,
+   "error": "(#324) Requires upload file (code 324, subcode None)"
+  },
+  "2026-12/2026-12-14/2026-12-14-daily-chakra-muladhara-ig": {
+   "at": "2026-12-14T09:02+03:00",
+   "attempts": 1,
+   "error": "An unknown error has occurred. (code 1, subcode None)"
+  },
+  "2026-12/2026-12-14/2026-12-14-daily-chakra-muladhara-ig-story": {
+   "at": "2026-12-14T09:02+03:00",
+   "attempts": 1,
+   "error": "An unknown error has occurred. (code 1, subcode None)"
+  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
