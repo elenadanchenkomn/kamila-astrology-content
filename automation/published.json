@@ -220,11 +220,6 @@
    "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
-  "2026-12/2026-12-17/2026-12-17-useful-qa-ig-story": {
-   "at": "2026-12-17T12:03+03:00",
-   "attempts": 1,
-   "error": "The requested resource does not exist (code 24, subcode 2207006)"
-  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1148,6 +1143,10 @@
   "2026-12/2026-12-17/2026-12-17-useful-qa-ig": {
    "at": "2026-12-17T12:03+03:00",
    "post_id": "18366088798218656"
+  },
+  "2026-12/2026-12-17/2026-12-17-useful-qa-ig-story": {
+   "at": "2026-12-17T12:04+03:00",
+   "post_id": "18145861489625144"
   },
   "en-2026-12-plan/2026-12-10-life-path-2-ig-story": {
    "at": "2026-12-10T20:30+03:00",
