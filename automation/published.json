@@ -1,5 +1,10 @@
 {
  "failed": {
+  "2026-12-reels/reel-year-2-ig": {
+   "at": "2026-12-18T19:32+03:00",
+   "attempts": 1,
+   "error": "загрузка видео: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
   "2026-12/2026-12-05/2026-12-05-aspect-fb": {
    "at": "2026-12-05T13:08+03:00",
    "attempts": 3,
@@ -723,6 +728,10 @@
   "2026-12-reels/reel-year-1-ig": {
    "at": "2026-12-17T19:32+03:00",
    "post_id": "18114990296231928"
+  },
+  "2026-12-reels/reel-year-2-fb": {
+   "at": "2026-12-18T19:32+03:00",
+   "post_id": "1836616200918170"
   },
   "2026-12/2026-12-01/2026-12-01-aspect-fb": {
    "at": "2026-12-01T13:03+03:00",
