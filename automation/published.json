@@ -220,11 +220,6 @@
    "attempts": 3,
    "error": "Error validating access token: The session is invalid because the user logged out. (code 190, subcode 467)"
   },
-  "2026-12/2026-12-18/2026-12-18-useful-event-explain-ig-story": {
-   "at": "2026-12-18T12:03+03:00",
-   "attempts": 1,
-   "error": "Media ID is not available (code 9007, subcode 2207027)"
-  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1232,6 +1227,10 @@
   "2026-12/2026-12-18/2026-12-18-useful-event-explain-ig": {
    "at": "2026-12-18T12:03+03:00",
    "post_id": "18060594824814425"
+  },
+  "2026-12/2026-12-18/2026-12-18-useful-event-explain-ig-story": {
+   "at": "2026-12-18T12:04+03:00",
+   "post_id": "18385634902211768"
   },
   "en-2026-12-plan/2026-12-10-life-path-2-ig-story": {
    "at": "2026-12-10T20:30+03:00",
