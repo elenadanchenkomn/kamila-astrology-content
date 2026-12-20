@@ -225,11 +225,6 @@
    "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
-  "2026-12/2026-12-20/2026-12-20-daily-chakra-sahasrara-ig-story": {
-   "at": "2026-12-20T09:02+03:00",
-   "attempts": 1,
-   "error": "Media ID is not available (code 9007, subcode 2207027)"
-  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1373,6 +1368,10 @@
   "2026-12/2026-12-20/2026-12-20-daily-chakra-sahasrara-ig": {
    "at": "2026-12-20T09:02+03:00",
    "post_id": "17973588513213741"
+  },
+  "2026-12/2026-12-20/2026-12-20-daily-chakra-sahasrara-ig-story": {
+   "at": "2026-12-20T09:16+03:00",
+   "post_id": "18120645017125729"
   },
   "en-2026-12-plan/2026-12-10-life-path-2-ig-story": {
    "at": "2026-12-10T20:30+03:00",
