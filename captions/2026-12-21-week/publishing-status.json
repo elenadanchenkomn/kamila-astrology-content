@@ -1,0 +1,22 @@
+{
+  "week": "2026-12-21",
+  "publisher": "metricool",
+  "status": "scheduled_and_verified",
+  "calendarEntries": 16,
+  "platformPublications": 23,
+  "instagram": {
+    "feed": 5,
+    "stories": 7
+  },
+  "facebook": {
+    "feed": 4,
+    "stories": 7
+  },
+  "autoPublish": true,
+  "providerStatus": "PENDING",
+  "timeZone": "Europe/Moscow",
+  "metricoolTimeZone": "Asia/Tbilisi",
+  "mediaCommit": "b5f956ed212e6d3586933c2e2299a4a441ceb2db",
+  "automationId": "instagram-facebook",
+  "duplicateProtection": "Publisher metricool is excluded from direct GitHub publishing"
+}
