@@ -1,0 +1,70 @@
+{
+  "week": "2026-12-21",
+  "publisher": "metricool",
+  "sources": [
+    "https://www.timeanddate.com/calendar/december-solstice.html",
+    "https://www.timeanddate.com/news/astronomy/moon-december-2026",
+    "https://spaceplace.nasa.gov/seasons/en/"
+  ],
+  "facts": {
+    "solsticeUTC": "2026-12-21T20:50:00Z",
+    "fullMoonUTC": "2026-12-24T01:28:00Z",
+    "moonEngine": "Swiss Ephemeris 2.10.3.2 Moshier, tropical geocentric, daily 06:00 UTC / 09:00 Moscow",
+    "moon": [
+      {
+        "day": 21,
+        "sign": 1,
+        "angle": 140.53
+      },
+      {
+        "day": 22,
+        "sign": 2,
+        "angle": 154.31
+      },
+      {
+        "day": 23,
+        "sign": 2,
+        "angle": 168.42
+      },
+      {
+        "day": 24,
+        "sign": 3,
+        "angle": 182.7
+      },
+      {
+        "day": 25,
+        "sign": 3,
+        "angle": 196.96
+      },
+      {
+        "day": 26,
+        "sign": 4,
+        "angle": 211.04
+      },
+      {
+        "day": 27,
+        "sign": 4,
+        "angle": 224.78
+      }
+    ]
+  },
+  "design": {
+    "colors": [
+      "#f7f2e9",
+      "#171717",
+      "#b79a59"
+    ],
+    "coverTool": "built-in ImageGen",
+    "coverPrompts": [
+      "9:16 cover matching supplied Kamila illustration: long black hair, closed eyes, crescent earring, gold star necklace. Ivory, black, gold, celestial orbit. Text: Неделя тихих итогов; 21–27 декабря; КАМИЛА.",
+      "Same illustrated reference style and layout. Text: Почему зимой день короткий?; Камила отвечает; КАМИЛА."
+    ],
+    "reels": "1080x1920, 27 seconds, readable titles, silent audio; no voice or third-party music",
+    "carousels": "1080x1350, six cards",
+    "stories": "1080x1920, one card daily"
+  },
+  "checks": {
+    "visualReview": "All cards, covers and titles inspected",
+    "duplicateProtection": "publisher=metricool is excluded by direct GitHub publisher"
+  }
+}
