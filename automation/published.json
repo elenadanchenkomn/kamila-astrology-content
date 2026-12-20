@@ -231,8 +231,8 @@
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "2026-12/2026-12-20/2026-12-20-signs-en-ig": {
-   "at": "2026-12-20T20:47+03:00",
-   "attempts": 1,
+   "at": "2026-12-20T20:55+03:00",
+   "attempts": 2,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
