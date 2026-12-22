@@ -250,6 +250,11 @@
    "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
+  "2026-12/2026-12-22/2026-12-22-daily-chakra-svadhisthana-en-ig": {
+   "at": "2026-12-22T16:02+03:00",
+   "attempts": 1,
+   "error": "Application request limit reached (code 4, subcode 2207051)"
+  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1513,6 +1518,14 @@
   "2026-12/2026-12-21/2026-12-21-useful-calendar-ig-story": {
    "at": "2026-12-21T12:04+03:00",
    "post_id": "18152965276497168"
+  },
+  "2026-12/2026-12-22/2026-12-22-daily-chakra-svadhisthana-en-fb": {
+   "at": "2026-12-22T16:02+03:00",
+   "post_id": "1529926466868030_122118102585565519"
+  },
+  "2026-12/2026-12-22/2026-12-22-daily-chakra-svadhisthana-en-ig-story": {
+   "at": "2026-12-22T16:02+03:00",
+   "post_id": "18133356155482694"
   },
   "2026-12/2026-12-22/2026-12-22-daily-chakra-svadhisthana-fb": {
    "at": "2026-12-22T09:02+03:00",
