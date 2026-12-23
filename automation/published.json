@@ -1,8 +1,8 @@
 {
  "failed": {
   "2026-12-reels/reel-year-7-ig": {
-   "at": "2026-12-23T19:32+03:00",
-   "attempts": 1,
+   "at": "2026-12-23T19:47+03:00",
+   "attempts": 2,
    "error": "загрузка видео: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "2026-12/2026-12-05/2026-12-05-aspect-fb": {
