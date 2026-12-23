@@ -266,8 +266,8 @@
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "2026-12/2026-12-23/2026-12-23-daily-chakra-manipura-en-ig": {
-   "at": "2026-12-23T16:17+03:00",
-   "attempts": 2,
+   "at": "2026-12-23T16:33+03:00",
+   "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
@@ -1637,6 +1637,14 @@
   "2026-12/2026-12-23/2026-12-23-moon-ig-story": {
    "at": "2026-12-23T10:03+03:00",
    "post_id": "18145513036669591"
+  },
+  "2026-12/2026-12-23/2026-12-23-numerology-fb": {
+   "at": "2026-12-23T16:34+03:00",
+   "post_id": "1369670162899166_122118640941522616"
+  },
+  "2026-12/2026-12-23/2026-12-23-numerology-ig": {
+   "at": "2026-12-23T16:34+03:00",
+   "post_id": "17985785703136555"
   },
   "2026-12/2026-12-23/2026-12-23-useful-chakra-case-fb": {
    "at": "2026-12-23T12:04+03:00",
