@@ -270,6 +270,11 @@
    "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
+  "2026-12/2026-12-23/2026-12-23-numerology-en-ig": {
+   "at": "2026-12-24T03:02+03:00",
+   "attempts": 1,
+   "error": "Application request limit reached (code 4, subcode 2207051)"
+  },
   "2026-12/2026-12-23/2026-12-23-useful-chakra-case-en-ig": {
    "at": "2026-12-23T21:02+03:00",
    "attempts": 3,
@@ -1650,6 +1655,10 @@
   "2026-12/2026-12-23/2026-12-23-moon-ig-story": {
    "at": "2026-12-23T10:03+03:00",
    "post_id": "18145513036669591"
+  },
+  "2026-12/2026-12-23/2026-12-23-numerology-en-fb": {
+   "at": "2026-12-24T03:02+03:00",
+   "post_id": "1529926466868030_122118627951565519"
   },
   "2026-12/2026-12-23/2026-12-23-numerology-fb": {
    "at": "2026-12-23T16:34+03:00",
