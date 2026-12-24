@@ -281,8 +281,8 @@
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "2026-12/2026-12-24/2026-12-24-daily-chakra-anahata-en-ig": {
-   "at": "2026-12-24T16:02+03:00",
-   "attempts": 1,
+   "at": "2026-12-24T16:17+03:00",
+   "attempts": 2,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
