@@ -296,8 +296,8 @@
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "2026-12/2026-12-25/2026-12-25-daily-chakra-vishuddha-en-ig": {
-   "at": "2026-12-25T16:17+03:00",
-   "attempts": 2,
+   "at": "2026-12-25T16:32+03:00",
+   "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
