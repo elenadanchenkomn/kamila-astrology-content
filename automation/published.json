@@ -295,6 +295,11 @@
    "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
+  "2026-12/2026-12-25/2026-12-25-daily-chakra-vishuddha-en-ig": {
+   "at": "2026-12-25T16:02+03:00",
+   "attempts": 1,
+   "error": "Application request limit reached (code 4, subcode 2207051)"
+  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1774,6 +1779,14 @@
   "2026-12/2026-12-24/2026-12-24-useful-qa-ig-story": {
    "at": "2026-12-24T12:04+03:00",
    "post_id": "18113156273525242"
+  },
+  "2026-12/2026-12-25/2026-12-25-daily-chakra-vishuddha-en-fb": {
+   "at": "2026-12-25T16:02+03:00",
+   "post_id": "1529926466868030_122119179237565519"
+  },
+  "2026-12/2026-12-25/2026-12-25-daily-chakra-vishuddha-en-ig-story": {
+   "at": "2026-12-25T16:02+03:00",
+   "post_id": "18671060746057130"
   },
   "2026-12/2026-12-25/2026-12-25-daily-chakra-vishuddha-fb": {
    "at": "2026-12-25T09:02+03:00",
