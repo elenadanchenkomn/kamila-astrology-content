@@ -22,7 +22,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -220,13 +220,47 @@ def publish_instagram(j: dict, ig: str, sha: str) -> str:
     else:
         raise MetaError("в Instagram нельзя опубликовать пост без картинки или видео")
     ig_wait(cid)
-    media_id = api("POST", f"{G}/{ig}/media_publish", data={"creation_id": cid})["id"]
+    try:
+        media_id = api("POST", f"{G}/{ig}/media_publish", data={"creation_id": cid})["id"]
+    except MetaError as e:
+        # Instagram иногда публикует пост, но отвечает ошибкой (например, «Application request limit reached»,
+        # code 4 / 2207051). Повтор тогда даёт дубль — с 19.12.2026 так на английском аккаунте вышли тройные посты.
+        # Поэтому сначала проверяем, не появился ли пост с этой подписью за последние 30 минут.
+        found = ig_find_recent(ig, caption, t)
+        if found:
+            print(f"ℹ️ media_publish ответил ошибкой ({e}), но пост уже опубликован: {found}")
+            return found
+        raise
     if j.get("firstCommentText") and t != "STORY":
         try:
             api("POST", f"{G}/{media_id}/comments", data={"message": j["firstCommentText"]})
         except MetaError as e:
             print(f"⚠️ первый комментарий не добавлен: {e}")
     return media_id
+
+
+def ig_find_recent(ig: str, caption: str, t: str, minutes: int = 30):
+    """id недавней публикации с той же подписью (для сторис — любой сторис за это время), иначе None."""
+    try:
+        if t == "STORY":
+            items = api("GET", f"{G}/{ig}/stories", params={"fields": "id,timestamp"}).get("data", [])
+        else:
+            items = api("GET", f"{G}/{ig}/media", params={"fields": "id,caption,timestamp", "limit": 10}).get("data", [])
+    except MetaError as e:
+        print(f"⚠️ не удалось проверить, вышел ли пост: {e}")
+        return None
+    now = datetime.now(timezone.utc)
+    head = (caption or "").strip()[:80]
+    for m in items:
+        try:
+            ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        except (KeyError, ValueError):
+            continue
+        if (now - ts).total_seconds() > (5 if t == "STORY" else minutes) * 60:
+            continue
+        if t == "STORY" or (head and (m.get("caption") or "").strip()[:80] == head):
+            return m["id"]
+    return None
 
 
 # ---------------- Facebook ----------------
