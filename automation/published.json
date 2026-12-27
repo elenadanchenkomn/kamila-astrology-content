@@ -310,6 +310,11 @@
    "attempts": 3,
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
+  "2027-01-birthday/reel-birthday-5-ig": {
+   "at": "2026-12-27T19:32+03:00",
+   "attempts": 1,
+   "error": "загрузка видео: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
    "at": "2026-12-06T18:01+03:00",
    "attempts": 3,
@@ -1973,6 +1978,10 @@
   "2026-12/2026-12-27/2026-12-27-weekly-fb": {
    "at": "2026-12-27T18:03+03:00",
    "post_id": "1369670162899166_122119485015522616"
+  },
+  "2027-01-birthday/reel-birthday-5-fb": {
+   "at": "2026-12-27T19:32+03:00",
+   "post_id": "1161423490044315"
   },
   "en-2026-12-plan/2026-12-10-life-path-2-ig-story": {
    "at": "2026-12-10T20:30+03:00",
