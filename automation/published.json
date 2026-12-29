@@ -311,8 +311,8 @@
    "error": "Application request limit reached (code 4, subcode 2207051)"
   },
   "2027-01-birthday/reel-birthday-8-ig": {
-   "at": "2026-12-29T19:47+03:00",
-   "attempts": 2,
+   "at": "2026-12-29T20:02+03:00",
+   "attempts": 3,
    "error": "загрузка видео: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "en-2026-12-plan/2026-12-06-natal-reading-fb": {
